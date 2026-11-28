@@ -1,6 +1,10 @@
 # Build outputs
 bin/
 obj/
+dist/
+__pycache__/
+*.dll
+*.pdb
 
 # IDE / editor
 .vscode/
